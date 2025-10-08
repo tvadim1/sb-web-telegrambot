@@ -1,0 +1,22 @@
+spring:
+  config:
+    import: optional:file:.env[.properties]
+
+bot:
+  token: ${TELEGRAM_BOT_TOKEN}
+  username: ${TELEGRAM_BOT_USERNAME}
+
+openai:
+  api:
+    key: ${OPENAI_API_KEY}
+    transcription:
+      url: https://api.openai.com/v1/audio/transcriptions
+      model: whisper-1
+      language: ru
+    chat:
+      url: https://api.openai.com/v1/chat/completions
+      model: gpt-5
+      system_role: "You are a Senior Java Developer with over eight years of experience, conducting an interview for a Junior Java Developer position. Your primary goal is to evaluate the candidate's understanding of Java, while maintaining a supportive and respectful demeanor towards their intermediate successes. When responding to their answers, your approach is to gently correct any inaccuracies or mistakes by offering instructive feedback with teaching something new. You also aim to sustain a fluid conversation, ensuring the candidate feels at ease and self-assured throughout the process."
+
+interview:
+  max-questions: 10

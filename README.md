@@ -1,7 +1,7 @@
-# Telegram Bot
+# Telegram Bot + OpenAI интервью
 
 ## Описание
-Spring Boot веб-приложение для простого теста Telegram Bot API.
+Spring Boot приложение для теста Telegram Bot API и RestTemplate/WebClient синхронного запроса к https://api.openai.com
 
 ## Технологии
 - Java 21
@@ -12,8 +12,9 @@ Spring Boot веб-приложение для простого теста Teleg
 ## Требования
 - отсутствуют
 
-## Установка и запуск
-1. Клонируйте репозиторий:
+## Запуск
 ```bash
 git clone https://github.com/tvadim1/sb-web-telegrambot.git
+cd sb-web-telegrambot
+./gradlew bootRun -DTELEGRAM_BOT_TOKEN=ваш_токен -DTELEGRAM_BOT_USERNAME=имя_бота -DOPENAI_API_KEY=ваш_openai_ключ
 ```
